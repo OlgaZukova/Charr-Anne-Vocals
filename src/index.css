@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush-50: #fff5f7;
+  --color-blush-100: #ffe8ed;
+  --color-blush-200: #ffcdd8;
+  --color-blush-400: #f07a90;
+  --color-blush-500: #e84a6a;
+
+  --color-champagne-200: #f5dfc4;
+
+  --font-serif: "Playfair Display", serif;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
