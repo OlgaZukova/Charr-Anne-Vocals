@@ -17,6 +17,8 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## Website Preview
 
-charr-anny-vocal.netlify.app
+## 🌐 Live Demo
+
+[View Charr Anne Vocals Website](https://charr-anny-vocal.netlify.app/)
 
 <img width="1892" height="985" alt="image" src="https://github.com/user-attachments/assets/adbdcd4e-36b2-4310-ba13-726a59e538d6" />
